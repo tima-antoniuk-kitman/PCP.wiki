@@ -1,4 +1,4 @@
-1. 1.1 ANSWERABLE AND NON-ANSWERABLE QUESTIONS
+1.1 ANSWERABLE AND NON-ANSWERABLE QUESTIONS
 1. Questions such as those below can be answered via the various datasets:
 
 1. Which coaches have active certifications and
