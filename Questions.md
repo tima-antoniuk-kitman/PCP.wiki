@@ -37,7 +37,15 @@ Identification of talented coaches
 
 
 
-**Create: EDI Index Metrics**
+**Dashboards**
+* Workforce Overview: current view + UEFA breakdown
+* EDI: Stack bar chart over time, interactive with selection criteria, like Sankey, and overview stats (gender split, ethnicity split, Age etc)
+* Coaches Pathway: High level stats and Sankey Diagram
+* Regions: Map based view and high level stats
+
+
+**Add tab based views**
 **Add filter: Employed / unemployed**
 **Include: Intervention references, either point in time or Programme X KPI Dashboard**
+**Create: EDI Index Metrics**
 **Add: Programme Management**
