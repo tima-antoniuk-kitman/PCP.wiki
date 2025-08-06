@@ -44,8 +44,9 @@ Identification of talented coaches
 * Regions: Map based view and high level stats
 
 
-**Add tab based views**
-**Add filter: Employed / unemployed**
-**Include: Intervention references, either point in time or Programme X KPI Dashboard**
-**Create: EDI Index Metrics**
-**Add: Programme Management**
+**Additions:**
+*Add tab based views*
+*Add filter: Employed / unemployed*
+*Include: Intervention references, either point in time or Programme X KPI Dashboard*
+*Create: EDI Index Metrics*
+*Add: Programme Management*
