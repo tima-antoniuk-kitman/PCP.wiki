@@ -15,20 +15,9 @@ But fundamental questions such as those below are unfortunately impossible to an
 1. What is the split of male to female coaches in the workforce? [ ]
 1. How many coaches from under-represented groups do we have in the professional coaching workforce? [ ]
 1. Which interventions would impact on the demographic makeup of the coaching landscape? [ ]
-1. What has been the impact of interventions on the
-1. demographic makeup of the coaching landscape? 
-
-1. What are the typical paths which coaches
-1. who end up at the top level have been on?
-
-1. Which coaches have the potential
-1. to be top coaches in the future?
-
-1. Which interventions would provide the best development
-1. opportunities across the coaching landscape?
-
-1. Which interventions would provide the best development
-1. opportunities for the coaches with the highest potential?
-
-1. What has been the impact of interventions on coaches
-1. being able to achieve the top roles in the game?Welcome to the PCP wiki!
+1. What has been the impact of interventions on the demographic makeup of the coaching landscape? [ ] 
+1. What are the typical paths which coaches who end up at the top level have been on?
+1. Which coaches have the potential to be top coaches in the future?  [ ]
+1. Which interventions would provide the best development opportunities across the coaching landscape? [ ]
+1. Which interventions would provide the best development opportunities for the coaches with the highest potential?  [ ]
+1. What has been the impact of interventions on coaches being able to achieve the top roles in the game?[ ]
