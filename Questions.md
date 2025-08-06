@@ -8,7 +8,7 @@
 1. What are the roles held within clubs across the women’s game for the 2023/24 season? [ ]
 1. What is the gender profile of all roles held within clubs across the women’s game for the 2023/24 season? [ ]
 
-But fundamental questions such as those below are unfortunately impossible to answer at present through the datasets which were shared:
+### But fundamental questions such as those below are unfortunately impossible to answer at present through the datasets which were shared:
 1. How many individuals are there in the professional coaching workforce? [ ]
 1. Which coaches are in employment right now? [ ]
 1. What is the demographic profile of coaches who are currently employed or currently active, and how has this profile changed over time? [ ]
